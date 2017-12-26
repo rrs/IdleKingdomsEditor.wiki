@@ -5,7 +5,7 @@ Start off by following the tutorial. After doing a prestige reset or two you wil
 **Prestige**
 ------------
 
-The best way to progress at this point is to maximise how much prestige you can get in a relatively short period of time. Approximately half a day to a day depending on how active you are. As a rule if you reach a shrine and the next tile costs over 1h then if the next shrine is 4 tiles away then it will take approximately 1 + 2 + 4 + 8 hours divided by 2(add boost) so about 7h. If it is 6 tiles away it will take 28 hours.
+The best way to progress at this point is to maximise how much prestige you can get in a relatively short period of time. Approximately half a day to a day depending on how active you are. As a rule if you reach a shrine and the next tile costs over 1h then its probably time to reset. If the next shrine is 4 tiles away then it will take approximately 1 + 2 + 4 + 8 hours divided by 2(add boost) so about 7h. If it is 6 tiles away it will take 28 hours.
 
 Straight lines to shrines that boost prestige are more efficient than expanding in all directions.
 
