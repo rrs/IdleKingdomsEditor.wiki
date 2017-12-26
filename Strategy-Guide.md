@@ -17,9 +17,13 @@ It's not worth getting the stockpile shrine as it uses a tile and provides littl
 ----------
 You don't need the shaman initially. You can go for the first couple of prestige shrines without getting it and at some point which I can't say exactly it's worth taking it so you can pick up the shrines that increase cart capacity and cost science
 
+**Food**
+--------
+It is not worth getting the shrines that increase the foraging hut multipliers at this point and you will get 95% or more of your food from hunters if you follow this style of play. It is best to have all forest tiles with hunters (except first and second if you have wood cutter and shaman) and a stock pile next to each one. If there are extra edges on your hunters you can put another stockpile there, if you can afford to do it.
+
 **Early prestige**
 ------------------
-The first tip is to sell the two grass tiles you need to claim to get to the wood cutter
+Tip: Sell the two grass tiles you need to claim to get to the wood cutter
 
 This is what you might have
 ![Poor riute](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/early%20poor%20route.png)
@@ -31,5 +35,18 @@ Your first path to a prestige shrine
 ![First prestige shrine](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/first%20prestige%20shrine.png)
 
 Second & third
-![Second and third](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/second%20prestige%20shrine.png)
+![2 & 3](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/2%20%26%203%20prestige%20shrine.png)
 
+Forth & fifth
+![4 & 5](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/4%20%26%205%20prestige%20shrine.png)
+
+You probably shouldn't go any further than the following route before working the shaman into your routes, although it may be better to do it sooner
+![End of no Shaman](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/end%20of%20shamanless.png)
+
+**Mid game prestige**
+---------------------
+
+Tip: Once you have enough science to buy the shrines that require it, sell the shaman and replace it with a hunter.
+
+The following is a good example of a route you can follow that includes the shaman. It is a little different because by working in some of the shrines that cost science you can actually get a route that works out only three tiles longer than not taking the shaman but also includes three cart shrines.
+![Early Shaman](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/early%20shaman%20route.png)
