@@ -26,7 +26,7 @@ It is not worth getting the shrines that increase the foraging hut multipliers a
 Tip: Sell the two grass tiles you need to claim to get to the wood cutter
 
 This is what you might have
-![Poor riute](https://github.com/rrs/IdleKingdomsEditor/blob/master//early%20poor%20route.png)
+![Poor riute](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/early%20poor%20route.png)
 
 But you can sell the top two tiles to give you
 ![Good route](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/early%20good%20route.png)
