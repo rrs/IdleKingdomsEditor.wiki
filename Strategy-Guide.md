@@ -56,5 +56,5 @@ The following is a good example of a route you can follow that includes the sham
 At around 200B prestige you will be able to get to about 50B fairly easily. Using something like.
 ![half trillion](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/halftrillion.png)
 
-You can keep on getting 50B a run if you are fairly active, or you can move onto 80B runs using
+You can keep on getting 50B a run if you are fairly active, or you can move onto 80B runs using something like
 ![trillion](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/trillion.png)
