@@ -19,7 +19,7 @@ You don't need the shaman initially. You can go for the first couple of prestige
 
 **Food**
 --------
-It is not worth getting the shrines that increase the foraging hut multipliers at this point and you will get 95% or more of your food from hunters if you follow this style of play. It is best to have all forest tiles with hunters (except first and second if you have wood cutter and shaman) and a stock pile next to each one. If there are extra edges on your hunters you can put another stockpile there, if you can afford to do it.
+It is not worth getting the shrines that increase the foraging hut multipliers at this point and you will get 95% or more of your food from hunters if you follow this style of play. It is best to have all forest tiles with hunters (except first and second if you have wood cutter and shaman) and a food store next to each one. If there are extra edges on your hunters you can put another stockpile there, if you can afford to do it.
 
 **Early prestige**
 ------------------
