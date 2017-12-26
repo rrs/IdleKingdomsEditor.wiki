@@ -18,4 +18,4 @@ It's not worth getting the stockpile shrine as it uses a tile and provides littl
 The first tip is to sell the two grass tiles you need to claim to get to the wood cutter
 
 This is what you might have
-[Poor Route](ScreenShots/early poor route.png)
+[PoorRoute](ScreenShots/early poor route.png)
