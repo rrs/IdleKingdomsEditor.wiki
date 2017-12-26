@@ -50,3 +50,8 @@ Tip: Once you have enough science to buy the shrines that require it, sell the s
 
 The following is a good example of a route you can follow that includes the shaman. It is a little different because by working in some of the shrines that cost science you can actually get a route that works out only three tiles longer than not taking the shaman but also includes three cart shrines.
 ![Early Shaman](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/early%20shaman%20route.png)
+
+**Getting to a trillion or two**
+-------------------------
+At around 200b prestige you will be able to get to about 50b fairly easily. You can keep on getting 50b a run if you are fairly active, or you can move onto 80b runs using
+![trillion](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/trillion.png)
