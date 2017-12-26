@@ -26,22 +26,22 @@ It is not worth getting the shrines that increase the foraging hut multipliers a
 Tip: Sell the two grass tiles you need to claim to get to the wood cutter
 
 This is what you might have
-![Poor riute](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/early%20poor%20route.png)
+![Poor riute](https://github.com/rrs/IdleKingdomsEditor/blob/master//early%20poor%20route.png)
 
 But you can sell the top two tiles to give you
-![Good route](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/early%20good%20route.png)
+![Good route](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/early%20good%20route.png)
 
 Your first path to a prestige shrine
-![First prestige shrine](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/first%20prestige%20shrine.png)
+![First prestige shrine](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/first%20prestige%20shrine.png)
 
 Second & third
-![2 & 3](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/2%20%26%203%20prestige%20shrine.png)
+![2 & 3](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/2%20%26%203%20prestige%20shrine.png)
 
 Forth & fifth
-![4 & 5](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/4%20%26%205%20prestige%20shrine.png)
+![4 & 5](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/4%20%26%205%20prestige%20shrine.png)
 
 You probably shouldn't go any further than the following route before working the shaman into your routes, although it may be better to do it sooner
-![End of no Shaman](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/end%20of%20shamanless.png)
+![End of no Shaman](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/end%20of%20shamanless.png)
 
 **Mid game prestige**
 ---------------------
@@ -49,12 +49,12 @@ You probably shouldn't go any further than the following route before working th
 Tip: Once you have enough science to buy the shrines that require it, sell the shaman and replace it with a hunter.
 
 The following is a good example of a route you can follow that includes the shaman. It is a little different because by working in some of the shrines that cost science you can actually get a route that works out only three tiles longer than not taking the shaman but also includes three cart shrines.
-![Early Shaman](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/early%20shaman%20route.png)
+![Early Shaman](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/early%20shaman%20route.png)
 
 **Getting to a trillion or two**
 -------------------------
 At around 200B prestige you will be able to get to about 50B fairly easily. Using something like.
-![half trillion](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/halftrillion.png)
+![half trillion](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/halftrillion.png)
 
 You can keep on getting 50B a run if you are fairly active, or you can move onto 80B runs using something like
-![trillion](https://github.com/rrs/IdleKingdomsEditor/blob/master/Screenshots/trillion.png)
+![trillion](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/trillion.png)
