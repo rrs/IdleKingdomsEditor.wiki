@@ -1,3 +1,13 @@
+##### Table of Contents
+* [Prestige](#prestige)
+* [Stockpile](#stockpile)
+* [Shaman](#shaman)
+* [Food](#food)
+* [Early prestige](#early-prestige)
+* [Mid game prestige](#mid-game-prestige)
+* [Getting to a trillion or two](#getting-to-a-trillion-or-two)
+* [Royal edicts](#royal-edicts)
+
 **General strategy**
 --------------------
 Start off by following the tutorial. After doing a prestige reset or two you will probably find you have a shaman that doesn't provide much value and stockpile costs start to increase out of reach.
@@ -58,3 +68,19 @@ At around 200B prestige you will be able to get to about 50B fairly easily. Usin
 
 You can keep on getting 50B a run if you are fairly active, or you can move onto 80B runs using something like
 ![trillion](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/trillion.png)
+
+**Royal edicts**
+---------------
+The  number of available edicts is dictated by how many buildings you have (at least level 10) the table below shows how many buildings you need for the number of edicts
+
+| Buildings | Edicts |
+|-----------|--------|
+|1          |1       |
+|6          |2       |
+|11         |3       |
+|14         |4       |
+|19         |5       |
+|44         |6       |
+|53         |7       |
+|60         |8       |
+|69         |9       |
