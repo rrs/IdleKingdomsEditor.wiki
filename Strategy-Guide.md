@@ -1,4 +1,5 @@
 ##### Table of Contents
+* [Map Randomisation](#map-randomisation)
 * [Prestige](#prestige)
 * [Stockpile](#stockpile)
 * [Shaman](#shaman)
@@ -11,6 +12,10 @@
 **General strategy**
 --------------------
 Start off by following the tutorial. After doing a prestige reset or two you will probably find you have a shaman that doesn't provide much value and stockpile costs start to increase out of reach.
+
+**Map Randomisation**
+---------------------
+The map in the editor is the original map when it was the same each time. Now the map will slightly change each reset. Shrines have a chance to move 1 tile in each directions (as long as its a forest or grass tile its moving to). Forests have a chance to become grass and grass have a lesser chance to become forests, they are balanced so on average you will have the same number of forest and grass tiles as the original map. It is very unlikely you will play with the original map, however the map does not change significantly. The strategy here still applies but there is a little more variety. A route that takes 15 to get to a shrine might take 14, or 16 for example, it might remain the same.
 
 **Prestige**
 ------------
