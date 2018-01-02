@@ -24,10 +24,10 @@ Generally you are soft limited by how many tiles you can reach, here a some rout
 ------------
 ![98-520](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/routes/98-520.png)
 
-**98 Tiles**
+**100 Tiles**
 ------------
 ![100-1270](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/routes/100-1270.png)
 
-**98 Tiles**
+**103 Tiles**
 ------------
 ![103-2190](https://github.com/rrs/IdleKingdomsEditor/blob/master/docs/images/routes/103-2190.png)
