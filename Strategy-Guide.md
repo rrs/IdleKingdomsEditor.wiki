@@ -1,16 +1,20 @@
 ##### Table of Contents
-* [Map Randomisation](#map-randomisation)
-* [Prestige](#prestige)
-* [Stockpile](#stockpile)
-* [Shaman](#shaman)
-* [Food](#food)
+* [General strategy](#general-strategy)
+  * [Map Randomisation](#map-randomisation)
+  * [Prestige](#prestige)
+  * [Stockpile](#stockpile)
+  * [Shaman](#shaman)
+  * [Food](#food)
+* [In depth strategy](#in-depth-strategy)
+  * [First reset](#first-reset)
 * [Early prestige](#early-prestige)
 * [Mid game prestige](#mid-game-prestige)
 * [Getting to a trillion or two](#getting-to-a-trillion-or-two)
 * [Royal edicts](#royal-edicts)
 
 **General strategy**
---------------------
+====================
+
 Start off by following the tutorial. After doing a prestige reset or two you will probably find you have a shaman that doesn't provide much value and stockpile costs start to increase out of reach.
 
 **Map Randomisation**
@@ -20,7 +24,7 @@ The map in the editor is the original map when it was the same each time. Now th
 **Prestige**
 ------------
 
-The best way to progress at this point is to maximise how much prestige you can get in a relatively short period of time. Approximately half a day to a day depending on how active you are. As a rule if you reach a shrine and the next tile costs over 1h then its probably time to reset. If the next shrine is 4 tiles away then it will take approximately 1 + 2 + 4 + 8 hours divided by 2(add boost) so about 7h. If it is 6 tiles away it will take 28 hours.
+The best way to progress is to maximise how much prestige you can get in a relatively short period of time. In the early stages you can reset quickly and make large gains. Early resets might take and hour or less, and later resets will take approximately half a day to a day depending on how active you are. A rule of thumb to start is you want to reach a new prestige shrine on each reset, sometimes you might make 2 extra or it might take more of a push to reach the next than usual. Later on a simple rule is if you reach a shrine and the next tile costs over 1h then its probably time to reset. If the next shrine is 4 tiles away then it will take approximately 1 + 2 + 4 + 8 hours divided by 2(add boost) so about 7h. If it is 6 tiles away it will take 28 hours.
 
 Straight lines to shrines that boost prestige are more efficient than expanding in all directions.
 
@@ -30,11 +34,16 @@ It's not worth getting the stockpile shrine as it uses a tile and provides littl
 
 **Shaman**
 ----------
-You don't need the shaman initially. You can go for the first couple of prestige shrines without getting it and at some point which I can't say exactly it's worth taking it so you can pick up the shrines that increase cart capacity and cost science
+You don't need the shaman initially, and now it doesn't even appear until 300 prestige. You can go for the first couple of prestige shrines without getting it and at some point which I can't say exactly it's worth taking it so you can pick up the shrines that increase cart capacity and cost science
 
 **Food**
 --------
 It is not worth getting the shrines that increase the foraging hut multipliers at this point and you will get 95% or more of your food from hunters if you follow this style of play. It is best to have all forest tiles with hunters (except first and second if you have wood cutter and shaman) and a food store next to each one. If there are extra edges on your hunters you can put another food store there, if you can afford to do it.
+
+**In depth strategy**
+=====================
+
+coming soon
 
 **Early prestige**
 ------------------
