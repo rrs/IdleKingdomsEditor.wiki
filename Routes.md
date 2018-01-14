@@ -50,10 +50,3 @@ Below is a table of relative efficiency of routes at 10T prestige
 |1270(100)|5.17M       |
 |2190(105)|4.936M      |
 |2190(103)|3.54M       |
-
-
-
-
-
-
-:
