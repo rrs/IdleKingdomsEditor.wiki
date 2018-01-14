@@ -43,14 +43,14 @@ Generally shorter routes will get you the most prestige over time, by repeating 
 
 Below is a table of relative efficiency of routes at 10T prestige
 
-| Route   | Efficiency |
-|---------|------------|
-| 46(87)  | 207.74M    |
-|52(90)   |94.27M      |
-|80(91)   |83.27M      |
-|300(94)  |30.59M      |
-|340(96)  |23.66M      |
-|520(98)  |12.36M      |
-|1270(100)|5.17M       |
-|2190(105)|4.936M      |
-|2190(103)|3.54M       |
+| Route    | Efficiency |
+|----------|------------|
+|87 (46B)  |207.74M/s   |
+|90 (52B)  |94.27M/s    |
+|91 (80B)  |83.27M/s    |
+|94 (300B) |30.59M/s    |
+|96 (340B) |23.66M/s    |
+|98 (520B) |12.36M/s    |
+|100 (1.3T)|5.17M/s     |
+|105 (2.2T)|4.936M/s    |
+|103 (2.2T)|3.54M/s     |
